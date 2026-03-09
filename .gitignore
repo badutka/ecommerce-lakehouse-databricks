@@ -152,3 +152,6 @@ cython_debug/
 #.idea/
 
 .idea/workspace.xml
+
+data/*
+!data/.gitkeep
